@@ -7,6 +7,6 @@ public class Main {
 		System.out.println("Hello world!");
 		int []arr = new int[10];
 		ArrayList list = new ArrayList();
-		
+		int a  = 29;
 	}
 }
