@@ -8,5 +8,6 @@ public class Main {
 		int []arr = new int[10];
 		ArrayList list = new ArrayList();
 		int a  = 29;
+		int c = a-19;
 	}
 }
