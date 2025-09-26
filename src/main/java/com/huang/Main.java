@@ -9,7 +9,6 @@ public class Main {
 		ArrayList list = new ArrayList();
 		int a  = 29;
 		int c = a-19;
-		
-		String h = "hh";
+		System.out.println(0.1+0.2);
 	}
 }
